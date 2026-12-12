@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Profile | Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navigation">
+      <a class="brand" href="#home">MY PROFILE</a>
+      <div class="nav-links">
+        <a href="#statement">Profile</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#contributions">Contributions</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero-content" id="home">
+      <p class="eyebrow">PERSONAL ACADEMIC PORTFOLIO</p>
+      <h1>Your Name</h1>
+      <h2>Student • Aspiring Technology Professional</h2>
+      <p class="intro">
+        I am a motivated student interested in technology, problem-solving,
+        software development and using digital solutions to address real-world needs.
+      </p>
+      <a class="primary-button" href="#contact">Get in touch</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="section profile-grid" id="statement">
+      <div>
+        <p class="eyebrow">01 / NIH-INSPIRED BIOSKETCH</p>
+        <h2>Personal Statement</h2>
+      </div>
+      <div>
+        <p>
+          I am an enthusiastic and adaptable student with an interest in
+          information technology and practical software development. My academic
+          work has helped me build knowledge in programming, database management,
+          systems analysis, web development and computer systems.
+        </p>
+        <p>
+          I enjoy learning through practical projects, collaborating with others
+          and applying technical knowledge to solve problems. My goal is to keep
+          developing my skills and contribute to useful, reliable and innovative
+          technology solutions.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <p class="eyebrow">02 / ACADEMIC BACKGROUND</p>
+      <h2>Education and Training</h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="date">[Year – Present]</span>
+          <div>
+            <h3>[Your Qualification / Programme]</h3>
+            <p>[Name of Institution] · [Location]</p>
+            <p class="muted">Relevant areas: programming, databases, data structures,
+              operating systems, systems analysis and web design.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="date">[Year – Year]</span>
+          <div>
+            <h3>[Previous Qualification]</h3>
+            <p>[Name of School] · [Location]</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shaded" id="experience">
+      <p class="eyebrow">03 / PROFESSIONAL DEVELOPMENT</p>
+      <h2>Experience and Skills</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Software Development</h3>
+          <p>Java programming, object-oriented programming and desktop application development.</p>
+        </article>
+        <article class="card">
+          <h3>Database Management</h3>
+          <p>Relational database design, SQL, normalization and database connectivity.</p>
+        </article>
+        <article class="card">
+          <h3>Web Development</h3>
+          <p>HTML, CSS and JavaScript for responsive and interactive websites.</p>
+        </article>
+        <article class="card">
+          <h3>Systems Analysis</h3>
+          <p>Requirements gathering, process analysis, system design and documentation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contributions">
+      <p class="eyebrow">04 / SELECTED CONTRIBUTIONS</p>
+      <h2>Projects and Contributions</h2>
+      <article class="project">
+        <div class="project-number">01</div>
+        <div>
+          <h3>Farm Management System</h3>
+          <p>
+            A proposed Java-based system for managing farm activities, including
+            crop and livestock records, feeding, breeding, milk production,
+            vaccinations and other farm operations.
+          </p>
+          <span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">Database Design</span>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-number">02</div>
+        <div>
+          <h3>Academic and Collaborative Work</h3>
+          <p>
+            Participation in academic assignments and group projects involving
+            requirements management, system documentation, research and technical presentations.
+          </p>
+          <span class="tag">Teamwork</span><span class="tag">Research</span><span class="tag">Documentation</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="section shaded">
+      <p class="eyebrow">05 / CORE STRENGTHS</p>
+      <h2>Professional Interests</h2>
+      <div class="interest-list">
+        <span>Software Engineering</span>
+        <span>Database Systems</span>
+        <span>Web Technologies</span>
+        <span>Problem Solving</span>
+        <span>Technology for Development</span>
+        <span>Continuous Learning</span>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div>
+        <p class="eyebrow">06 / LET'S CONNECT</p>
+        <h2>Contact Me</h2>
+        <p>Have a question, opportunity or project in mind? Send me a message.</p>
+        <p class="muted small">Complete the form and submit your message.</p>
+      </div>
+
+      <form id="contactForm">
+        <label for="senderName">Your name</label>
+        <input type="text" id="senderName" name="name" placeholder="Enter your name" required>
+
+        <label for="senderEmail">Your email</label>
+        <input type="email" id="senderEmail" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit">Send Message</button>
+        <p id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+    <p>Personal academic profile · NIH-biosketch-inspired format</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
