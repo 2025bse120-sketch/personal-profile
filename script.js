@@ -18,7 +18,7 @@ contactForm.addEventListener("submit", function (event) {
   }
 
   // Replace this address with the email address where you want to receive messages.
-  const recipientEmail = "YOUR_EMAIL@example.com";
+  const recipientEmail = "2025bse120@std.must.ac.ug";
   const subject = encodeURIComponent("Website message from " + name);
   const body = encodeURIComponent(
     "Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message
